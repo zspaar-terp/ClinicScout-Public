@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About | ClinicScout</title>
+    <link rel="stylesheet" href="/css/style.css">
+    
+</head>
+<body>
+<header class="topbar">
+    <div class="nav-wrap">
+        <a class="brand" href="/">ClinicScout</a>
+        <nav aria-label="Main navigation"><a href="/">Home</a><a href="/search.html">Prospecting</a><a href="/about.html" aria-current="page">About</a><a href="/help.html">Help</a></nav>
+    </div>
+</header>
+<main>
+<h1>About ClinicScout</h1>
+<section class="panel prose">
+    <h2>Why this project?</h2>
+    <p>Finding contact information for medical organizations can take a lot of time, as my previous employer discovered. ClinicScout puts the search and lead list in one place.</p>
+    <h2>How it works:</h2>
+    <p>The <a href="https://npiregistry.cms.hhs.gov/api-page">CMS NPI Registry API</a> provides organization information. Supabase stores saved leads, notes, and contact status.</p>
+    <p>HTML, CSS, and JavaScript do the pages of course. Node.js and Express run the server. Chart.js shows the status chart, and SweetAlert2 shows messages and confirmations.</p>
+    <p class="notice">Registry details can be missing or outdated. An NPI does not verify licensure. Do not enter patient information.</p>
+    <a href="/search.html" class="button">Search organizations</a>
+</section>
+</main>
+<footer>
+    <div class="footer-wrap">
+        <span><strong>ClinicScout</strong> • INST 377</span>
+        <span>Data: <a href="https://npiregistry.cms.hhs.gov/" target="_blank" rel="noopener noreferrer">CMS NPI Registry</a></span>
+    </div>
+</footer>
+</body>
+</html>

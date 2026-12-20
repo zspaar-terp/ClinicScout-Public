@@ -1,0 +1,28 @@
+{
+  "name": "clinicscout",
+  "version": "1.0.0",
+  "description": "A medical business prospecting dashboard",
+  "license": "ISC",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node --test tests/*.test.js",
+    "postinstall": "node scripts/copy-libraries.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "body-parser": "^2.4.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14",
+    "usa-state-validator": "^1.0.6",
+    "chart.js": "4.5.1",
+    "sweetalert2": "11.26.17"
+  },
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  }
+}

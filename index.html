@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | ClinicScout</title>
+    <link rel="stylesheet" href="/css/style.css">
+    
+</head>
+<body>
+<header class="topbar">
+    <div class="nav-wrap">
+        <a class="brand" href="/">ClinicScout</a>
+        <nav aria-label="Main navigation"><a href="/" aria-current="page">Home</a><a href="/search.html">Prospecting</a><a href="/about.html">About</a><a href="/help.html">Help</a></nav>
+    </div>
+</header>
+<main>
+<section class="intro">
+    <h1>ClinicScout</h1>
+    <p>Find medical organizations, save leads, and keep track of who to contact.</p>
+</section>
+<section class="panel home-search">
+    <h2>Start a search</h2>
+    <p class="muted">Enter at least one search filter.</p>
+    <form action="/search.html" method="get">
+        <div class="search-fields"><label>Organization name or type<input name="name" placeholder="e.g. Johns Hopkins, dentist" maxlength="200"></label>
+<label>Popular organization types<select name="category">
+<option value="">Any / choose a type</option>
+<option value="Clinic/Center">Clinics and medical centers</option>
+<option value="Hospital">Hospitals</option>
+<option value="Urgent Care">Urgent care centers</option>
+<option value="Dentist">Dental practices</option>
+<option value="Primary Care">Primary care clinics</option>
+<option value="Family Medicine">Family medicine</option>
+<option value="Physical Therapist">Physical therapy</option>
+<option value="Pharmacy">Pharmacies</option>
+<option value="Mental Health">Mental health clinics</option>
+<option value="Pediatrics">Pediatrics</option>
+<option value="Home Health">Home health agencies</option>
+<option value="Clinical Medical Laboratory">Medical laboratories</option>
+<option value="Durable Medical Equipment">Medical equipment suppliers</option>
+</select></label>
+<label>Custom specialty<input name="specialty" placeholder="Overrides popular type" maxlength="200"></label>
+<label>City<input name="city" placeholder="e.g. College Park" maxlength="100"></label>
+<label>State<input name="state" placeholder="MD" maxlength="2" pattern="[A-Za-z]{2}" title="Two-letter state abbreviation"></label>
+<label>ZIP code<input name="zip" placeholder="20740" maxlength="5" inputmode="numeric" pattern="[0-9]{5}"></label></div>
+        <button class="button" type="submit">Search medical organizations</button>
+    </form>
+</section>
+
+<p class="disclaimer">Public business information only. Do not enter patient information. An NPI is not proof of licensure.</p>
+</main>
+<footer>
+    <div class="footer-wrap">
+        <span><strong>ClinicScout</strong> • INST 377</span>
+        <span>Data: <a href="https://npiregistry.cms.hhs.gov/" target="_blank" rel="noopener noreferrer">CMS NPI Registry</a></span>
+    </div>
+</footer>
+</body>
+</html>
